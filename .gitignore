@@ -1,0 +1,25 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Platform build artifacts
+android/.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Local scaffolding/backups created during setup
+nexus_scaffold/
+android_custom_backup/
+
